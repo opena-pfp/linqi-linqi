@@ -35,7 +35,7 @@ layout:
 
 ### Diagrama de red
 
-<figure><img src=".gitbook/assets/axoview-export-2026-11-24T19_37_05.590Z.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/axoview-export-2026-11-24T19_37_05.590Z.png" alt=""><figcaption></figcaption></figure>
 
 | **Componente**     | **Rol en la arquitectura**                                                                                                               | **Flujo principal / Puerto habitual**                                       |
 | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
